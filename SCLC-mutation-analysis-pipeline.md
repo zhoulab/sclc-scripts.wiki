@@ -13,7 +13,7 @@ Identifying significantly mutated genes in SCLC - Lists of silent and non-silent
 ## Oncotator
 
     module load oncotator
-    oncotator --input_format=VCF --output_format=TCGAMAF --skip-no-alt /path/to/SCLC.muTect.vcf /path/to/oncotator_output.maf hg19
+    oncotator --input_format=VCF --output_format=TCGAMAF --skip-no-alt --db-dir /ufrc/zhou/share/projects/Oncogenomics_varsha/oncotator/oncotator_v1_ds_Jan262014 /path/to/SCLC.muTect.vcf /path/to/oncotator_output.maf hg19
 
 Use `--skip-no-alt` to exclude GT of 0/0 or ./. variants.
 
