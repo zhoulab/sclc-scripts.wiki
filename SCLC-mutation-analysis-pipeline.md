@@ -17,6 +17,8 @@ Identifying significantly mutated genes in SCLC - Lists of silent and non-silent
 
 Use `--skip-no-alt` to exclude GT of 0/0 or ./. variants.
 
+Use '--db-dir /ufrc/zhou/share/projects/Oncogenomics_varsha/oncotator/oncotator_v1_ds_Jan262014' for annotating genes.
+
 ## MutSigCV
 
 http://software.broadinstitute.org/cancer/software/genepattern/modules/docs/MutSigCV 
